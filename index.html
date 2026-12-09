@@ -56,6 +56,25 @@
   </div>
 </header>
 
+<!-- SEASONAL BANNER (winter 2026-27) — delete from here to "END SEASONAL BANNER", plus the matching block at the bottom of styles.css.
+     Auto-hides after the data-expires date, so leaving it in place is harmless. -->
+<aside class="season-banner" data-expires="2027-03-01" aria-label="Seasonal offer for home sellers">
+  <div class="wrap season-inner">
+    <p><strong>New year, next move?</strong> Spring is Jacksonville's busiest selling season. Know your number before the rush.</p>
+    <div class="season-links">
+      <a class="season-btn" href="sellers.html#intake">Start Your Seller Plan</a>
+      <a class="season-alt" href="https://instahomeprices.com" target="_blank" rel="noopener">Quick home value →</a>
+    </div>
+  </div>
+</aside>
+<script>
+  (function () {
+    var b = document.querySelector('.season-banner');
+    if (b && new Date() >= new Date(b.dataset.expires + 'T00:00:00')) b.remove();
+  })();
+</script>
+<!-- END SEASONAL BANNER -->
+
 <section class="hero">
   <div class="wrap">
     <div class="rule"></div>
