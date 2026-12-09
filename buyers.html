@@ -11,6 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <!-- GA4 tag added at go-live -->
+<!-- Analytics: Umami (cookieless). Replace UMAMI_WEBSITE_ID with the site ID from cloud.umami.is. -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="UMAMI_WEBSITE_ID" data-domains="smithandcummings.com"></script>
+<script src="analytics.js"></script>
 </head>
 <body>
 
@@ -55,7 +58,7 @@
       <h2>Buyer intake</h2>
       <p>Tell us what you're looking for and we'll start pulling matches — including homes that aren't on the portals yet.</p>
     </div>
-    <form class="intake" action="https://api.web3forms.com/submit" method="POST">
+    <form class="intake" data-lead="buyer" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="a67a24a9-44e8-475d-8240-e3a9df61dd03">
       <input type="hidden" name="subject" value="Buyer Intake — smithandcummings.com">
       <input type="hidden" name="from_name" value="Smith & Cummings Website">
