@@ -11,6 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <!-- GA4 tag added at go-live -->
+<!-- Analytics: Umami (cookieless).. -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="e4882fd7-3829-4d04-95f4-1875f399705f" data-domains="smithandcummings.com"></script>
+<script src="analytics.js"></script>
 </head>
 <body>
 
@@ -55,7 +58,7 @@
         </div>
       </div>
       <div>
-        <form class="intake" action="https://api.web3forms.com/submit" method="POST">
+        <form class="intake" data-lead="contact" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="a67a24a9-44e8-475d-8240-e3a9df61dd03">
           <input type="hidden" name="subject" value="Contact — smithandcummings.com">
           <input type="hidden" name="from_name" value="Smith & Cummings Website">
