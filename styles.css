@@ -194,3 +194,22 @@ footer a:hover { color: var(--navy); }
   nav a:not(.cta):not(.active) { display: none; }
   .hero { padding: 64px 0 56px; }
 }
+
+/* SEASONAL BANNER (winter 2026-27) — remove this block along with the banner markup in index.html */
+.season-banner { background: var(--cyan); color: var(--navy); }
+.season-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px 24px; flex-wrap: wrap; padding: 12px 24px;
+}
+.season-banner p { font-size: 0.95rem; margin: 0; }
+.season-banner strong { font-weight: 600; }
+.season-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.season-btn {
+  background: var(--navy); color: #fff; text-decoration: none;
+  font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em;
+  padding: 8px 16px; border-radius: 3px; white-space: nowrap;
+}
+.season-btn:hover { background: #16395c; }
+.season-alt { color: var(--navy); font-size: 0.88rem; font-weight: 600; white-space: nowrap; }
+@media (max-width: 700px) { .season-inner { justify-content: center; text-align: center; } }
+/* END SEASONAL BANNER */
